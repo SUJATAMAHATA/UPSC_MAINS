@@ -1,0 +1,411 @@
+[
+  {
+    "id": "qualifying",
+    "title": "Qualifying Language Papers",
+    "subPapers": [
+      {
+        "title": "Qualifying Language Papers",
+        "sections": [
+          {
+            "title": "English Language Skills",
+            "items": [
+              { "id": "q_en_1", "label": "Comprehension of given complex prose passages" },
+              { "id": "q_en_2", "label": "Précis Writing (Summarization and structural conciseness)" },
+              { "id": "q_en_3", "label": "Grammar Usage, Applied Idioms, and Core Vocabulary" },
+              { "id": "q_en_4", "label": "Short Essay writing on foundational topics" }
+            ]
+          },
+          {
+            "title": "Indian Languages Skills",
+            "items": [
+              { "id": "q_il_1", "label": "Comprehension of vernacular text frameworks" },
+              { "id": "q_il_2", "label": "Précis Writing in designated regional script" },
+              { "id": "q_il_3", "label": "Grammatical construction and vocabulary syntax" },
+              { "id": "q_il_4", "label": "Short Essay layout parameters" },
+              { "id": "q_il_5", "label": "Translation Matrix: English to Indian Language and vice-versa" }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "essay",
+    "title": "Essay",
+    "subPapers": [
+      {
+        "title": "Paper I - Essay Architecture",
+        "sections": [
+          {
+            "title": "Core Compositional Parameters",
+            "items": [
+              { "id": "p1_m_1", "label": "Structuring ideas in systemic, orderly, and logical fashion" },
+              { "id": "p1_m_2", "label": "Writing concisely with precision and exact expressions" },
+              { "id": "p1_m_3", "label": "Analysing socio-economic, political, and historical essay contexts" },
+              { "id": "p1_m_4", "label": "Decoding and structuring philosophical / abstract essay prompts" }
+            ]
+          },
+          {
+            "title": "Thematic Essay Categories",
+            "items": [
+              { "id": "p1_t_1", "label": "Philosophical/abstract theme essays (quotes-based, values-based)" },
+              { "id": "p1_t_2", "label": "Social issue essays (gender, inequality, education, youth)" },
+              { "id": "p1_t_3", "label": "Economy & governance essays (development models, policy debates)" },
+              { "id": "p1_t_4", "label": "Science-technology essays (innovation, ethics of new tech)" },
+              { "id": "p1_t_5", "label": "Environment & ethics essays (sustainability, climate justice)" }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gs1",
+    "title": "GS-I",
+    "subPapers": [
+      {
+        "title": "Paper II - General Studies I",
+        "sections": [
+          {
+            "title": "Indian Heritage & Culture",
+            "items": [
+              { "id": "g1_c_1", "label": "Architecture & Sculptures: Indus Valley, Mauryan, Post-Mauryan, Gupta, Temple structures, Indo-Islamic, and Colonial styles" },
+              { "id": "g1_c_2", "label": "Visual & Performing Arts: Murals vs Miniatures, Folk paintings, Classical and Folk dances, Hindustani/Carnatic music, Puppetry" },
+              { "id": "g1_c_3", "label": "Literature & Philosophy: Vedic, Sangam, Bhakti-Sufi literature, Shad-Darshana (6 orthodox schools), Buddhist and Jain schools" }
+            ]
+          },
+          {
+            "title": "Modern Indian History & Freedom Struggle",
+            "items": [
+              { "id": "g1_h_1", "label": "18th-Century Transition: Decline of Mughals, expansion of regional states, mercantilist phases of British East India Company" },
+              { "id": "g1_h_2", "label": "Colonial Economic Impact: Land revenue settlements (Permanent, Ryotwari, Mahalwari), De-industrialisation, Drain of Wealth theory" },
+              { "id": "g1_h_3", "label": "Early Resistance: Tribal revolts (Santhal, Munda), peasant uprisings (Indigo, Pabna), Revolt of 1857 (causes, limitations, legacy)" },
+              { "id": "g1_h_4", "label": "National Movements: Moderate vs Extremist phases, Swadeshi movement, Gandhian mass phases (NCM, CDM, Quit India), Revolutionary movements, communal politics & partition" },
+              { "id": "g1_h_5", "label": "Regional & Personality Contributions: Region-wise freedom movement leaders (Bengal, Punjab, Madras, Maharashtra), princely-state freedom struggles, women revolutionaries" }
+            ]
+          },
+          {
+            "title": "Post-Independence Consolidation",
+            "items": [
+              { "id": "g1_p_1", "label": "State-Making: Integration of princely states (Kashmir, Hyderabad, Junagadh), Tribal integration policy accents" },
+              { "id": "g1_p_2", "label": "Reorganisation & Adjustments: Linguistic Reorganisation (Fazl Ali Commission), early land reforms, Green Revolution genesis" }
+            ]
+          },
+          {
+            "title": "World History & Political Ideologies",
+            "items": [
+              { "id": "g1_w_1", "label": "Revolutions: Enlightenment, American War of Independence, French Revolution, Industrial Revolution (causes, capitalism's rise), Russian Revolution 1917" },
+              { "id": "g1_w_2", "label": "World Wars & Ideologies: Imperial rivalries, Treaty of Versailles, Fascism/Nazism rise, League of Nations vs United Nations" },
+              { "id": "g1_w_3", "label": "Decolonisation Dynamics: Scramble for Africa, Southeast Asian decolonisation, Cold War blocks (NATO vs Warsaw Pact), Non-Aligned Movement" },
+              { "id": "g1_w_4", "label": "Redrawal of National Boundaries: Post-WWI/WWII territorial reorganisation, Middle East mandate system, Indian subcontinent partition aftermath" }
+            ]
+          },
+          {
+            "title": "Indian Society Architecture",
+            "items": [
+              { "id": "g1_s_1", "label": "Salient Features: Caste system dynamics, joint-family transitions, regional/linguistic pluralism frameworks" },
+              { "id": "g1_s_2", "label": "Women & Demography: Feminisation of agriculture, unpaid care economy glass ceilings, SHGs, demographic dividend challenges, ageing profiles" },
+              { "id": "g1_s_3", "label": "Social Pathologies: Urban updates (slums, solid waste gridlocks), absolute vs relative poverty models, globalization vs local culture metrics" },
+              { "id": "g1_s_4", "label": "Isms: Communalism foundations, Regionalism (sons-of-the-soil doctrine), Secularism variants (Western vs Indian models), Social Empowerment indicators" },
+              { "id": "g1_s_5", "label": "Women's Organizations: Self-help federations, National Commission for Women mandate, gender budgeting impact assessment, grassroots women's collectives" }
+            ]
+          },
+          {
+            "title": "Geography: Physical, Resource & Climate",
+            "items": [
+              { "id": "g1_g_1", "label": "Geomorphology: Plate Tectonics theory, earthquake epicenters, tsunami mechanics, vulcanism, Tropical vs Temperate cyclones" },
+              { "id": "g1_g_2", "label": "Resource Allocation: Global mineral distribution (Lithium, Rare Earths, Coal, Iron Ore), South Asian hydrology, Polymetallic nodules" },
+              { "id": "g1_g_3", "label": "Industrial Location Metrics: Primary/Secondary factors (Weber's theory), iron & steel footprint shifts, textile hubs, IT and petrochemical layout drivers" },
+              { "id": "g1_g_4", "label": "Ecological Changes: Glacial retreat, polar ice-cap depletion, marine heatwaves, coral bleaching, monsoon variability, desertification tracks" },
+              { "id": "g1_g_5", "label": "World's Physical Geography: Major landform systems (fold/block mountains, plateaus, plains), ocean current patterns (Gulf Stream, Humboldt), Koppen climate classification, monsoon mechanism" },
+              { "id": "g1_g_6", "label": "Flora & Fauna Shifts: Biodiversity hotspot stress indicators, species range migration under climate shifts, mangrove and coral ecosystem degradation" }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gs2",
+    "title": "GS-II",
+    "subPapers": [
+      {
+        "title": "Paper III - General Studies II",
+        "sections": [
+          {
+            "title": "Indian Constitution & Polity Systems",
+            "items": [
+              { "id": "g2_p_1", "label": "Evolution: Regulating Acts to GoI Act 1935, Preamble vision, Fundamental Rights horizontal application, DPSP vs FR tussles, Basic Structure evolution" },
+              { "id": "g2_p_2", "label": "Federal Friction: Article 356 misuse paradigms, Inter-state water disputes, Finance Commission distribution vectors, 5th & 6th Schedules, Governor's discretionary scope" },
+              { "id": "g2_p_3", "label": "Local Self-Governance: 73rd/74th amendments, funds-functions-functionaries shortfalls, ULB fiscal constraints, PESA applications" },
+              { "id": "g2_p_4", "label": "State Organs: Parliamentary decline metrics, anti-defection loopholes (10th schedule), judicial activism vs overreach, Collegium vs NJAC parameters" },
+              { "id": "g2_p_5", "label": "Constitutional & Statutory Bodies: CAG, ECI autonomy, UPSC structural tracks, NITI Aayog matrix, NHRC, NGT, Competition Commission of India" },
+              { "id": "g2_p_6", "label": "RPA Indicators: Disqualification parameters under Sec 8, 9, 10 of Representation of People Act 1951, criminalisation dynamics, electoral finance" }
+            ]
+          },
+          {
+            "title": "Legislature, Executive & Judiciary Architecture",
+            "items": [
+              { "id": "g2_l_1", "label": "Legislature Functioning: Parliament & State legislature structure, sessions, conduct of business (Question Hour, Zero Hour), powers & privileges, disruption trends" },
+              { "id": "g2_l_2", "label": "Separation of Powers: Checks-and-balances design, dispute redressal mechanisms across organs, scope of judicial review" },
+              { "id": "g2_l_3", "label": "Executive Structure: Council of Ministers accountability, Ministries/Departments coordination, Cabinet Secretariat's coordinating role" },
+              { "id": "g2_l_4", "label": "Comparative Constitutionalism: Indian scheme vs US Presidential model, UK Westminster model, federal structures of Canada & Australia" },
+              { "id": "g2_l_5", "label": "Regulatory & Quasi-Judicial Bodies: RBI, SEBI, TRAI, IRDAI mandates; Tribunals (NCLT, CAT, NGT) adjudicatory powers" }
+            ]
+          },
+          {
+            "title": "Governance & Social Justice Frameworks",
+            "items": [
+              { "id": "g2_g_1", "label": "Policy & Execution: Central Sector vs Centrally Sponsored schemes, pipeline bottlenecks, pressure group vectors, performance budgeting" },
+              { "id": "g2_g_2", "label": "Development Stakeholders: NGO foreign funding adjustments (FCRA rules), SHG-Bank linkage systems, CSR project evaluations" },
+              { "id": "g2_g_3", "label": "Social Infrastructure: Primary vs Tertiary healthcare, digital divide in education (NEP targets), stunting-wasting-malnutrition trilemma, NFSA parameters" },
+              { "id": "g2_g_4", "label": "Vulnerable Safe-keeping: PoA act implementations, Rights of Persons with Disabilities, Transgender protections, senior citizen asset security" },
+              { "id": "g2_g_5", "label": "Accountability Structures: RTI adjustments, Citizen's Charters gaps (Sevottam model), Social Audits (MGNREGA), e-governance (DBT, ULIP models)" },
+              { "id": "g2_g_6", "label": "Civil Services: Bureaucratic inertia parameters, lateral entry debates, tenure security systems, Mission Karmayogi" },
+              { "id": "g2_g_7", "label": "Health, Education & HRD: National Health Policy targets, NEP 2020 rollout, human resource development indices, skill-development mission architecture" },
+              { "id": "g2_g_8", "label": "Poverty & Hunger: Multidimensional Poverty Index metrics, Global Hunger Index concerns, food-security architecture, PDS revamping objectives" }
+            ]
+          },
+          {
+            "title": "International Relations & Global Architecture",
+            "items": [
+              { "id": "g2_i_1", "label": "Neighborhood Matrix: India-Pakistan ties, India-China border & String of Pearls strategy, India-Nepal hydro-diplomacy, Act East indicators" },
+              { "id": "g2_i_2", "label": "Global Groupings: Strategic autonomy inside QUAD, BRICS expansions, G20 institutional benchmarks, SCO engagement" },
+              { "id": "g2_i_3", "label": "Exogenous Policies: US-China trade variances, protectionist tariff regimes, European Carbon Border Adjustment Mechanisms (CBAM)" },
+              { "id": "g2_i_4", "label": "Institutions & Diaspora: UNSC reforms, Bretton Woods structural rebalancing, WTO Appellate deadlock, Diaspora soft power, remittance flows" }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gs3",
+    "title": "GS-III",
+    "subPapers": [
+      {
+        "title": "Paper IV - General Studies III",
+        "sections": [
+          {
+            "title": "Indian Economy, Budgeting & Infrastructure",
+            "items": [
+              { "id": "g3_e_1", "label": "Macro Growth: Resource mobilization channels, tax-to-GDP optimization, Middle-Income trap mitigation, jobless growth diagnostics, formalization trends" },
+              { "id": "g3_e_2", "label": "Government Budgeting: Revenue vs Capital allocations, FRBM fiscal targets, off-budget borrowing mechanics, Gender and Green budgeting inputs" },
+              { "id": "g3_e_3", "label": "Land Reforms: Land ceiling execution, land fragmentation records digitization (SVAMITVA parameters)" },
+              { "id": "g3_e_4", "label": "Liberalization Tracks: 1991 reforms aftermath on manufacturing, disinvestment strategies, industrial corridor masterplans" },
+              { "id": "g3_e_5", "label": "Infrastructure Networks: PM Gati Shakti National Master Plan, PPP frameworks (BOT, HAM, TOT models), National Logistics Policy benchmarks, Renewable energy grids" },
+              { "id": "g3_e_6", "label": "Employment & Inclusive Growth: Jobless-growth debate, informal-sector employment generation, inclusive-growth indicators, MSME employment potential" },
+              { "id": "g3_e_7", "label": "Sectoral Infrastructure: Port capacity augmentation (Sagarmala), railway modernization (dedicated freight corridors), airport privatization models, energy security mix (coal, renewables, nuclear)" }
+            ]
+          },
+          {
+            "title": "Agricultural Economics & Food Processing",
+            "items": [
+              { "id": "g3_a_1", "label": "Cropping & Irrigation: Monoculture pitfalls (Rice-Wheat), micro-irrigation deployment limits, Agri-stack digital architecture blueprints" },
+              { "id": "g3_a_2", "label": "Subsidies & Markets: WTO Amber/Green box boundaries, fertilizer subsidy DBT rationalization, MSP legal guarantee debates, APMC vs e-NAM networks" },
+              { "id": "g3_a_3", "label": "Food Processing: Upstream-downstream logistics gaps, Mega Food Parks evaluations, PM FME parameters for micro Agri-enterprises, animal husbandry economics" },
+              { "id": "g3_a_4", "label": "PDS & Food Security: Public Distribution System objectives and revamping, buffer-stock norms, National Food Security Act coverage, agricultural technology missions" },
+              { "id": "g3_a_5", "label": "Storage, Transport & Marketing: Cold-chain infrastructure gaps, warehousing capacity (CWC/FCI), post-harvest losses, e-NAM logistics integration" }
+            ]
+          },
+          {
+            "title": "Science, Technology & Intellectual Property",
+            "items": [
+              { "id": "g3_s_1", "label": "Indigenization: Defense manufacturing negative import lists, domestic space tech launchers market capitalization, local vaccine formulations" },
+              { "id": "g3_s_2", "label": "Frontier Applications: 5G/6G deployments, Semiconductor Mission ecosystems, National Quantum Mission tracks, AI ethics codes, CRISPR applications" },
+              { "id": "g3_s_3", "label": "IPR Regimes: Indian Patent Act Sec 3(d) anti-evergreening, compulsory licensing criteria, National IPR Policy metrics" },
+              { "id": "g3_s_4", "label": "Everyday S&T Applications: Biotechnology in agriculture and healthcare, civilian spinoffs of space technology, robotics-driven automation impact" },
+              { "id": "g3_s_5", "label": "Indian Achievements: ISRO mission milestones, indigenous defense platforms, domestic vaccine development capacity, notable Indian scientists' contributions" }
+            ]
+          },
+          {
+            "title": "Environment, Conservation & Disaster Management",
+            "items": [
+              { "id": "g3_v_1", "label": "Conservation Protocols: NCAP guidelines, Extended Producer Responsibility (EPR) plastic metrics, e-waste rules, EIA 2020 draft tracking" },
+              { "id": "g3_v_2", "label": "Disaster Mitigation: Sendai Framework goals, GLOF management, urban flood drainage resets, heatwave metrics, NDMA/SDRF legal mandates" }
+            ]
+          },
+          {
+            "title": "Internal Security Paradigms",
+            "items": [
+              { "id": "g3_i_1", "label": "Extremism Dynamics: Left-Wing Extremism (LWE) financial tracking, structural development deficits in red corridors" },
+              { "id": "g3_i_2", "label": "Digital & Communication Threats: Critical information infrastructure security, ransomware vectors, data sovereignty, social media manipulation trackers" },
+              { "id": "g3_i_3", "label": "Border & Organized Crime: CIBMS applications, Golden Crescent/Triangle drug routing, hawala systems, PMLA enforcement profiles, Security forces mandates" },
+              { "id": "g3_i_4", "label": "External-Internal Linkages: State-sponsored proxy elements, non-state actor networks, cross-border terror-financing channels" },
+              { "id": "g3_i_5", "label": "Development-Extremism Linkage: Correlation between underdevelopment and extremist recruitment, socio-economic deprivation indices in affected regions" }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gs4",
+    "title": "GS-IV",
+    "subPapers": [
+      {
+        "title": "Paper V - General Studies IV",
+        "sections": [
+          {
+            "title": "Ethics & Human Interface",
+            "items": [
+              { "id": "g4_e_1", "label": "Foundations: Meta-ethics vs Normative vs Applied parameters, deterministic outcomes of ethical frameworks inside public spaces" },
+              { "id": "g4_e_2", "label": "Value Transmission: Family units, educational pedagogies, and peer groups as vectors of moral baselines; administrative profiles of pioneers" },
+              { "id": "g4_e_3", "label": "Exemplars of Human Values: Lessons from lives of reformers and administrators (Raja Ram Mohan Roy, Ambedkar, Gandhi), ethical case histories of civil servants" }
+            ]
+          },
+          {
+            "title": "Attitude & Foundational Civil Service Values",
+            "items": [
+              { "id": "g4_a_1", "label": "Attitude Dynamics: Cognitive, Affective, Behavioral alignment, Cognitive dissonance resolution mechanics, Persuasion models" },
+              { "id": "g4_a_2", "label": "Civil Service Anchors: Nolan Principles of Public Life, political neutrality frameworks, empathy systems for marginal demographics, objectivity metrics" }
+            ]
+          },
+          {
+            "title": "Emotional Intelligence & Philosophical Thought",
+            "items": [
+              { "id": "g4_p_1", "label": "EI Matrix: Goleman's quadrants (self-awareness, self-regulation, empathy, social skill application), transactional crisis management using EI" },
+              { "id": "g4_p_2", "label": "Philosophers: Socratic virtue paths, Kantian deontology, Bentham/Mill Utilitarian limitations, Buddhist middle way, Gandhian 7 social sins, Rawlsian justice grids" }
+            ]
+          },
+          {
+            "title": "Probity in Governance & Applied Case Studies",
+            "items": [
+              { "id": "g4_r_1", "label": "Ethical Frameworks: Law vs Conscience paradoxes, Whistleblower protection systems, conflict of interest mitigation parameters" },
+              { "id": "g4_r_2", "label": "Probity Tools: Citizen's Charters optimization (Sevottam metrics), Code of Ethics vs Conduct legal bars, institutional anti-corruption drives, fund tracking" },
+              { "id": "g4_r_3", "label": "Applied Scenarios: Resolving complex case studies featuring administrative, structural, socio-ethical conflicts under pressure" },
+              { "id": "g4_r_4", "label": "Corporate & International Ethics: Corporate governance codes, ethical dimensions of international relations and funding, conflict-of-interest in bilateral aid" }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "optional",
+    "title": "Optional",
+    "subPapers": [
+      {
+        "title": "Optional Paper I - Sociology",
+        "sections": [
+          {
+            "title": "Discipline & Scientific Method",
+            "items": [
+              { "id": "soc1_d_1", "label": "Emergence of Sociology: Modernity & social change in Europe, scope vis-à-vis other social sciences, sociology vs common sense" },
+              { "id": "soc1_d_2", "label": "Science & Method: Scientific method and its critique, positivism and its critique, fact-value distinction & objectivity, non-positivist methodologies" }
+            ]
+          },
+          {
+            "title": "Research Methodology",
+            "items": [
+              { "id": "soc1_r_1", "label": "Methods & Techniques: Qualitative vs quantitative methods, techniques of data collection (survey, interview, observation, case study)" },
+              { "id": "soc1_r_2", "label": "Analytical Tools: Variables, sampling techniques, hypothesis formulation, reliability and validity" }
+            ]
+          },
+          {
+            "title": "Sociological Thinkers",
+            "items": [
+              { "id": "soc1_t_1", "label": "Marx & Durkheim: Historical materialism, mode of production, alienation, class struggle; division of labour, social fact, theory of suicide, religion and society" },
+              { "id": "soc1_t_2", "label": "Weber & Parsons: Social action, ideal types, authority typology, bureaucracy, Protestant Ethic thesis; social system, pattern variables" },
+              { "id": "soc1_t_3", "label": "Merton & Mead: Manifest/latent functions, conformity-deviance typology, reference groups; self and identity (symbolic interactionism)" }
+            ]
+          },
+          {
+            "title": "Stratification & Mobility",
+            "items": [
+              { "id": "soc1_s_1", "label": "Concepts & Theories: Equality, inequality, hierarchy, exclusion, poverty, deprivation; structural-functionalist, Marxist, Weberian stratification theories" },
+              { "id": "soc1_s_2", "label": "Dimensions & Mobility: Class, status group, gender, ethnicity, race dimensions; open/closed systems, types & sources of social mobility" }
+            ]
+          },
+          {
+            "title": "Work, Politics & Collective Action",
+            "items": [
+              { "id": "soc1_w_1", "label": "Work Organization: Slave, feudal, industrial/capitalist work organisation; formal-informal work sectors; labour and society" },
+              { "id": "soc1_w_2", "label": "Politics & Power: Sociological theories of power, power elite, bureaucracy, pressure groups, political parties; nation, state, citizenship, civil society, ideology" },
+              { "id": "soc1_w_3", "label": "Collective Action: Protest, agitation, social movements, revolution typologies" }
+            ]
+          },
+          {
+            "title": "Religion & Kinship Systems",
+            "items": [
+              { "id": "soc1_k_1", "label": "Religion: Sociological theories of religion, animism-monism-pluralism, sects & cults, secularization vs fundamentalism debates" },
+              { "id": "soc1_k_2", "label": "Kinship & Family: Family/household/marriage forms, lineage & descent systems, patriarchy & sexual division of labour, contemporary family trends" }
+            ]
+          },
+          {
+            "title": "Social Change in Modern Society",
+            "items": [
+              { "id": "soc1_c_1", "label": "Change Theories: Sociological theories of social change, development vs dependency paradigms, agents of change, education & S&T as change vectors" }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Optional Paper II - Indian Society: Structure & Change",
+        "sections": [
+          {
+            "title": "Perspectives & Colonial Impact",
+            "items": [
+              { "id": "soc2_p_1", "label": "Perspectives: Indological (Ghurye), structural-functionalist (Srinivas), Marxist (A R Desai) approaches to Indian society" },
+              { "id": "soc2_p_2", "label": "Colonial Impact: Social background of Indian nationalism, modernization of tradition, protest movements, social reform movements" }
+            ]
+          },
+          {
+            "title": "Rural, Agrarian & Caste Structure",
+            "items": [
+              { "id": "soc2_a_1", "label": "Village & Agrarian Structure: Idea of the Indian village & village studies, land tenure evolution, land reforms" },
+              { "id": "soc2_a_2", "label": "Caste System: Ghurye/Srinivas/Dumont/Beteille perspectives, features of caste, untouchability forms & perspectives" }
+            ]
+          },
+          {
+            "title": "Tribal Communities & Social Classes",
+            "items": [
+              { "id": "soc2_c_1", "label": "Tribal Issues: Definitional problems, geographical spread, colonial tribal policies, integration-autonomy debates" },
+              { "id": "soc2_c_2", "label": "Class Structure: Agrarian class structure, industrial class structure, Indian middle-class formation" }
+            ]
+          },
+          {
+            "title": "Kinship, Family & Religion in India",
+            "items": [
+              { "id": "soc2_k_1", "label": "Kinship Systems: Lineage/descent variations, kinship typologies, family & marriage forms in India, household dimensions, patriarchy & entitlements" },
+              { "id": "soc2_k_2", "label": "Religious Communities: Religious community profiles, minority-related issues" }
+            ]
+          },
+          {
+            "title": "Visions & Rural Transformation",
+            "items": [
+              { "id": "soc2_v_1", "label": "Visions of Change: Development planning & mixed economy, constitution & law as change instruments, education as change vector" },
+              { "id": "soc2_v_2", "label": "Rural Transformation: CDP & Panchayati Raj programmes, Green Revolution impact, changing agri production modes, rural labour bondage & migration" }
+            ]
+          },
+          {
+            "title": "Industrialization & Urbanization",
+            "items": [
+              { "id": "soc2_i_1", "label": "Industrial-Urban Change: Modern industry evolution, urban settlement growth, working-class structure & mobilization, informal sector & child labour, urban slums & deprivation" }
+            ]
+          },
+          {
+            "title": "Politics & Social Movements",
+            "items": [
+              { "id": "soc2_m_1", "label": "Politics & Society: Nation-democracy-citizenship, political parties & elites, regionalism & decentralization, secularization debates" },
+              { "id": "soc2_m_2", "label": "Social Movements: Peasant/farmer movements, women's movement, Dalit/backward-class movements, environmental movements, ethnicity/identity movements" }
+            ]
+          },
+          {
+            "title": "Population Dynamics",
+            "items": [
+              { "id": "soc2_n_1", "label": "Population size/growth/composition/distribution; birth-death-migration components; population policy & family planning; ageing, sex ratio, child/infant mortality, reproductive health issues" }
+            ]
+          },
+          {
+            "title": "Challenges of Social Transformation",
+            "items": [
+              { "id": "soc2_x_1", "label": "Development Crisis: Displacement, environmental sustainability challenges; poverty, deprivation, inequality" },
+              { "id": "soc2_x_2", "label": "Social Conflicts: Violence against women, caste & ethnic conflicts, communalism & religious revivalism, illiteracy & educational disparities" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

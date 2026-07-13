@@ -1,0 +1,11 @@
+{
+  "name": "upsc-mains-backend",
+  "version": "1.0.0",
+  "description": "JSON Server backend for UPSC Mains Syllabus Register.",
+  "scripts": {
+    "start": "json-server --watch db.json --port 3000"
+  },
+  "dependencies": {
+     "json-server": "^0.17.4"
+  }
+}
