@@ -2,7 +2,7 @@ import React, { useState, useEffect, useMemo, useRef } from 'react';
 import syllabusData from './data/syllabus.json';
 
 // In production, set VITE_API_URL to your deployed backend URL (e.g. https://your-api.up.railway.app)
-// Locally, Vite dev server proxies /progress, /currentAffairs, /answers → json-server on port 3000
+// Locally, Vite dev server proxies /progress, /currentAffairs, /answers → json-server on port 3000.
 const API_URL = import.meta.env.VITE_API_URL || '';
 
 export default function App() {
