@@ -2,15 +2,51 @@
   "progress": [
     {
       "syllabusId": "q_en_1",
-      "checked": true,
+      "checked": false,
       "note": "mk",
       "id": "iflw7Jo9Nhc"
     },
     {
       "syllabusId": "q_en_3",
-      "checked": true,
+      "checked": false,
       "note": "",
       "id": "yiqz1_t9I1Q"
+    },
+    {
+      "syllabusId": "q_en_4",
+      "checked": true,
+      "note": "",
+      "id": "b5K640C"
+    },
+    {
+      "syllabusId": "q_en_2",
+      "checked": false,
+      "note": "",
+      "id": "t4jXwm5"
+    },
+    {
+      "syllabusId": "g2_p_1",
+      "checked": true,
+      "note": "",
+      "id": "VzRFwxU"
+    },
+    {
+      "syllabusId": "g2_p_3",
+      "checked": false,
+      "note": "",
+      "id": "n5BIhuC"
+    },
+    {
+      "syllabusId": "g2_p_4",
+      "checked": false,
+      "note": "",
+      "id": "5T3zDM5"
+    },
+    {
+      "syllabusId": "g2_p_2",
+      "checked": false,
+      "note": "",
+      "id": "kOdQAJ6"
     }
   ],
   "currentAffairs": [],

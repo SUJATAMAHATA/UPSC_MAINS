@@ -27,3 +27,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+backend/upsc-json-backup-c119c71fa5ed.json
+backend/credentials.json
+backend/token.json

@@ -3,7 +3,11 @@
     "start": "node server.js"
   },
   "dependencies": {
+    "@google-cloud/local-auth": "^3.0.1",
+    "chokidar": "^5.0.0",
+    "googleapis": "^173.0.0",
     "json-server": "^0.17.4",
+    "mime-types": "^3.0.2",
     "upsc-mains": "file:.."
   }
 }
